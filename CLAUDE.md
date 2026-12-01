@@ -34,7 +34,7 @@ npm run preview      # 预览构建结果
    正文……
    ```
 3. **封面必填**。`N` 取比现有最大 seed 大的数：
-   `rg -oN --no-filename "seed/(\d+)/" content/posts -r '$1' | sort -n | tail -1`（当前最大 **763**，依次往后取）。缺封面卡片会退化成纯标题块。
+   `rg -oN --no-filename "seed/(\d+)/" content/posts -r '$1' | sort -n | tail -1`（当前最大 **853**，依次往后取；以命令输出为准）。缺封面卡片会退化成纯标题块。
 4. `npm run build` 验证无错。
 5. 提交并推送（见下）。
 
