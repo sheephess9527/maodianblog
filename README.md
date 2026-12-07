@@ -13,7 +13,7 @@
 > 这一节让任何新的 AI 或新登录的账号都能立刻接手。**先读完这一节再动手。**
 
 ### 一句话现状
-个人中文博客，仓库 `sheephess9527/maodianblog`，开发分支 `main`，推到 `main` 后 **Cloudflare Workers Builds 自动构建并部署**到 [www.maodian.uk](https://www.maodian.uk)，约 1–2 分钟生效。`dist/` 由 Cloudflare 在云端构建，**无需提交**。目前 190 篇文章。
+个人中文博客，仓库 `sheephess9527/maodianblog`，开发分支 `main`，推到 `main` 后 **Cloudflare Workers Builds 自动构建并部署**到 [www.maodian.uk](https://www.maodian.uk)，约 1–2 分钟生效。`dist/` 由 Cloudflare 在云端构建，**无需提交**。目前 198 篇文章。
 
 ### 凭据
 推送需要一个对该仓库有 **push 权限的 GitHub Personal Access Token**。它通过会话环境提供，**绝不写进仓库**。新接手者若没有，向仓库主人索取。
